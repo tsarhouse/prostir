@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | Простір</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f7f6; color: #333; line-height: 1.6; }
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; }
+        
+        header { background-color: #fff; padding: 20px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 30px; }
+        header .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: 700; color: #2c3e50; text-decoration: none; }
+        .logo span { color: #3498db; }
+        nav a { text-decoration: none; color: #555; margin-left: 20px; font-weight: 500; transition: color 0.3s; }
+        nav a:hover, nav a.active { color: #3498db; }
+
+        /* Стилі форми */
+        .contact-section { background: #fff; padding: 40px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); max-width: 600px; margin: 0 auto; }
+        .contact-section h2 { text-align: center; margin-bottom: 10px; color: #2c3e50; font-size: 32px; }
+        .contact-section p { text-align: center; margin-bottom: 30px; color: #7f8c8d; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 500; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px; }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: #3498db; }
+        
+        .btn { display: inline-block; padding: 12px 20px; background-color: #3498db; color: white; text-decoration: none; border-radius: 5px; text-align: center; transition: background 0.3s; border: none; cursor: pointer; }
+        .btn:hover { background-color: #2980b9; }
+        .btn-large { width: 100%; font-size: 18px; font-weight: bold; }
+
+        footer { text-align: center; padding: 20px 0; margin-top: 50px; background-color: #2c3e50; color: #fff; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Простір.<span>Нерухомість</span></a>
+            <nav>
+                <a href="index.html">Квартири</a>
+                <a href="contact.html" class="active">Зв'язатися з нами</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="contact-section">
+            <h2>Залиште заявку на перегляд</h2>
+            <p>Заповніть форму нижче, і наш менеджер зв'яжеться з вами протягом 15 хвилин.</p>
+            
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Ваше ім'я</label>
+                    <input type="text" id="name" name="name" required placeholder="Олександр">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Номер телефону</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+38 (099) 000-00-00">
+                </div>
+                <div class="form-group">
+                    <label for="interest">Об'єкт, що цікавить</label>
+                    <select id="interest" name="interest">
+                        <option value="studio">Студія "Повітря"</option>
+                        <option value="loft">Лофт "Енергія"</option>
+                        <option value="family">ЖК "Сімейний"</option>
+                        <option value="other">Інше / Підбір нерухомості</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Додаткові побажання</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Напишіть, коли вам зручно подивитися квартиру..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-large">Відправити заявку</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Простір. Всі права захищені.</p>
+    </footer>
+</body>
+</html>
